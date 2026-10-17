@@ -8,7 +8,7 @@ it makes from the disc goes to a work folder outside the repository (default `..
 | What | Notes |
 |---|---|
 | [devkitPro](https://devkitpro.org/wiki/Getting_Started) | packages `switch-dev switch-sdl2 switch-mesa switch-tools` |
-| Python 3.8+ | on Windows run scripts with `py -3` (Git Bash's `python` may be devkitPro's msys2 Python) |
+| Python 3.8+ | on Windows run scripts with `py -3` (Git Bash's `python` may be devkitPro's msys2 Python); for an `.rvz` disc image also `py -3 -m pip install zstandard` |
 | Git | on Windows, Git for Windows (its `bash` runs the Switch build) |
 | Java 21 (JDK) | for Ghidra, e.g. Temurin 21 |
 | [Ghidra 12.1.4](https://github.com/NationalSecurityAgency/ghidra/releases) | unzip anywhere |
@@ -23,7 +23,7 @@ commit: its function list, metadata and Ghidra export scripts.
 py -3 tools/build_from_iso.py "D:/Games/Mario Kart Double Dash (USA).iso" --ghidra C:/tools/ghidra_12.1.4_PUBLIC
 ```
 
-`.iso`, `.gcm` and `.ciso` all work. It:
+`.iso`, `.gcm`, `.ciso` and `.rvz` all work. It:
 
 1. checks the disc is GM4E01 and extracts `main.dol` (its SHA-1 must match the supported build),
 2. clones MKDD-Recomp (pinned),
