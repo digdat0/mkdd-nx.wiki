@@ -8,6 +8,13 @@ Companion apps for Windows and Mac, from the [latest release](https://github.com
 - [[Route Editor|Route-Editor]]: edit the routes the CPUs drive in single player battles.
 - [[HD Textures App|HD-Textures-App]]: convert the MKDD HD texture pack for the Switch.
 
+## Mods
+
+- [[MKDD Plus|MKDD-Plus]]: the Mario Kart: Double Dash!! Plus mod (3.3 NTSC), its cups, courses and arenas.
+- [[Retro Track Grand Prix|Retro-Track-Grand-Prix]]: Retro Track Grand Prix 2.1, installed on the Switch from its patch.
+- [[HD Textures|HD-Textures-App]]: the MKDD HD texture pack.
+- [[Character packs|Characters-App]]: custom characters on extra select screen pages.
+
 ## Building
 
 - [[Build Instructions|Build-Instructions]]: build `MKDD-NX.nro` from your own disc image.

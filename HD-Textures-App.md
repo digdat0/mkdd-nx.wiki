@@ -31,16 +31,23 @@ Download the **English** version of the pack from [mkddhd](https://sites.google.
 1. Copy `hd-textures.bin` to `sdmc:/switch/MKDD-NX/mods/hd/` (create the folders). The name must be exactly `hd-textures.bin`.
 2. Start the game. **HD TEXTURES** in the − menu now shows ON. Switch it off to compare during a race; the hint on that row counts the textures shown in HD.
 
-Textures load in the background: one shows in its original form for a moment, then switches to HD. Races stay at 60 fps.
+Textures load in the background from the SD card: one shows in its original form for a moment, then switches to HD. Up to about 80 MB of GPU memory is used at a time, and races stay at 60 fps.
 
 ## Other packs
 
-Textures are matched the way Dolphin matches them, so other packs in Dolphin's `tex1_` format for GM4E01 work the same way.
+Textures are matched the way Dolphin matches them (format, size and the XXH64 hash of the original texture), so other packs in Dolphin's `tex1_` format for GM4E01 work the same way.
 
 ## Command line
 
-The app is `tools/hdtex_app/` in the repository. The converter alone is `tools/hdtex_pack.py` (Python 3 with Pillow, and a C compiler for the BC7 encoder):
+The app is built from `tools/hdtex_app/` in the repository. The converter alone is `tools/hdtex_pack.py`.
 
-```
-py -3 tools/hdtex_pack.py "D:/Downloads/MKDD HD/GM4E01" "D:/Downloads/hd-textures.bin"
-```
+**Needs:** Python 3 with Pillow (`py -3 -m pip install pillow`) and a C compiler for the bundled BC7 encoder (`tools/bc7enc.c`, built automatically on first run). On Windows that is MSYS2's UCRT64 gcc (`pacman -S mingw-w64-ucrt-x86_64-gcc` in an MSYS2 shell, found at `C:\msys64\ucrt64\bin`); elsewhere any gcc or clang. Set `CC` to use another compiler.
+
+1. Find the pack's `GM4E01` folder (the one Dolphin would load from `Load/Textures/GM4E01`, full of `tex1_..._.png` files).
+2. Convert it (about 6 minutes on a 12-thread PC; the result is about 790 MB):
+
+   ```
+   py -3 tools/hdtex_pack.py "D:/Downloads/MKDD HD/GM4E01" "D:/Downloads/hd-textures.bin"
+   ```
+
+3. Copy it to the SD card and turn it on, as in [Install](#install).
