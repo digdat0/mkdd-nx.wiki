@@ -1,0 +1,46 @@
+The **MKDD-NX HD Textures** app converts the community **MKDD HD texture pack**, made for Dolphin, into the one file MKDD-NX loads on the Switch. The Switch can't use the pack's PNGs directly (about 1 GB, and decoding them would stall the game), so the app turns them into GPU-ready textures at the pack's full resolution.
+
+## Download
+
+From the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest):
+
+| Computer | File |
+|---|---|
+| Windows | `MKDD-NX-HD-Textures.exe` |
+| Mac, Apple Silicon (M1 and later) | `MKDD-NX-HD-Textures-arm64.dmg` |
+| Mac, Intel | `MKDD-NX-HD-Textures-x86_64.dmg` |
+
+Nothing else needs installing.
+
+- **Windows:** if it says "Windows protected your PC", click **More info**, then **Run anyway**.
+- **Mac:** open the `.dmg` and drag the app to **Applications**. The app isn't signed by Apple, so the first time, right-click it and choose **Open**. On newer macOS, if that isn't offered, try to open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
+
+## Get the pack
+
+Download the **English** version of the pack from [mkddhd](https://sites.google.com/view/mkddhd/home-page) (the Mega link on that site; the app has the link too) and extract it. The pack isn't included with MKDD-NX.
+
+## Convert
+
+1. Open the app.
+2. **Texture pack**: choose the pack's `GM4E01` folder, or the folder you extracted it into (the app finds `GM4E01` inside).
+3. **Output folder**: where to save `hd-textures.bin` (about 800 MB).
+4. **Convert.** It takes about 5-15 minutes and keeps the computer awake, so you can walk away. When it's done, the window says where the file is.
+
+## Install
+
+1. Copy `hd-textures.bin` to `sdmc:/switch/MKDD-NX/mods/hd/` (create the folders). The name must be exactly `hd-textures.bin`.
+2. Start the game. **HD TEXTURES** in the − menu now shows ON. Switch it off to compare during a race; the hint on that row counts the textures shown in HD.
+
+Textures load in the background: one shows in its original form for a moment, then switches to HD. Races stay at 60 fps.
+
+## Other packs
+
+Textures are matched the way Dolphin matches them, so other packs in Dolphin's `tex1_` format for GM4E01 work the same way.
+
+## Command line
+
+The app is `tools/hdtex_app/` in the repository. The converter alone is `tools/hdtex_pack.py` (Python 3 with Pillow, and a C compiler for the BC7 encoder):
+
+```
+py -3 tools/hdtex_pack.py "D:/Downloads/MKDD HD/GM4E01" "D:/Downloads/hd-textures.bin"
+```
