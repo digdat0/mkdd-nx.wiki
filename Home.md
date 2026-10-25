@@ -1,5 +1,9 @@
 Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario Kart: Double Dash!!; see the [README](https://github.com/digdat0/mkdd-nx#readme) to get started.
 
+## Playing
+
+- [[Options Menu|Options-Menu]]: every option of the − menu.
+
 ## Apps
 
 Companion apps for Windows and Mac, from the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest). None contain game code or data.
