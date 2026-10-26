@@ -1,4 +1,4 @@
-The **MKDD-NX Route Editor** edits the routes the computer karts drive in single player battles. The game's arenas have no paths for CPUs, so MKDD-NX carries its own route for every arena (the game's six and MKDD Plus's 24), built into the `.nro`. You don't need this app to play battles. It's for making the CPUs drive differently.
+**Battle Routes**, the route editor in the MKDD-NX Tools app, edits the routes the computer karts drive in single player battles. The game's arenas have no paths for CPUs, so MKDD-NX carries its own route for every arena (the game's six and MKDD Plus's 24), built into the `.nro`. You don't need this app to play battles. It's for making the CPUs drive differently.
 
 ## Download
 
@@ -6,18 +6,18 @@ From the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest):
 
 | Computer | File |
 |---|---|
-| Windows | `MKDD-NX-Route-Editor.exe` |
-| Mac, Apple Silicon (M1 and later) | `MKDD-NX-Route-Editor-arm64.dmg` |
-| Mac, Intel | `MKDD-NX-Route-Editor-x86_64.dmg` |
+| Windows | `MKDD-NX-Tools.exe` |
+| Mac, Apple Silicon (M1 and later) | `MKDD-NX-Tools-arm64.dmg` |
+| Mac, Intel | `MKDD-NX-Tools-x86_64.dmg` |
 
-Nothing else needs installing.
+Nothing else needs installing. It's one app for all of MKDD-NX's tools, each in its own tab: click the **Battle Routes** tab (or **Open** on its card on the **Start** tab). You can switch tabs at any time; each tool keeps what you were doing.
 
 - **Windows:** if it says "Windows protected your PC", click **More info**, then **Run anyway**.
 - **Mac:** open the `.dmg` and drag the app to **Applications**. The app isn't signed by Apple, so the first time, right-click it and choose **Open**. On newer macOS, if that isn't offered, try to open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
 
 ## Start
 
-The app asks for three folders and files, and remembers them for next time:
+It asks for three folders and files, and remembers them for next time:
 
 1. **Routes folder**: where your routes are saved. Put the SD card in your computer and pick `switch/MKDD-NX/routes` (create the `routes` folder if there is none).
 2. **Disc image** (optional; Cancel skips it): your own `.iso`, `.gcm`, `.ciso` or `.rvz`. It draws the game's arena maps. It's only read; nothing from it is saved.
@@ -100,7 +100,7 @@ The built-in routes are in the repository's [routes](https://github.com/digdat0/
 
 ## Command line
 
-The app is `tools/route_editor.py` in the repository (Python 3 with Pillow; `zstandard` for `.rvz`):
+The tool is `tools/route_editor.py` in the repository (Python 3 with Pillow; `zstandard` for `.rvz`):
 
 ```
 py -3 tools/route_editor.py [<routes folder>] [--disc IMAGE] [--mod "MKDD Plus folder"] [--game-map]

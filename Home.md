@@ -6,11 +6,11 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario K
 
 ## Apps
 
-Companion apps for Windows and Mac, from the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest). None contain game code or data.
+**MKDD-NX Tools**, one app for Windows and Mac, from the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest): `MKDD-NX-Tools.exe`, or `MKDD-NX-Tools-arm64.dmg` (Apple Silicon) / `MKDD-NX-Tools-x86_64.dmg` (Intel). It contains no game code or data. Each tool has its own tab:
 
-- [[Characters App|Characters-App]]: add custom characters from GameBanana and the MKDD wiki.
-- [[Route Editor|Route-Editor]]: edit the routes the CPUs drive in single player battles.
-- [[HD Textures App|HD-Textures-App]]: convert the MKDD HD texture pack for the Switch.
+- [[HD Textures|HD-Textures-App]]: convert the MKDD HD texture pack for the Switch.
+- [[Characters|Characters-App]]: add custom characters from GameBanana and the MKDD wiki.
+- [[Battle Routes|Route-Editor]]: edit the routes the CPUs drive in single player battles.
 
 ## Mods
 

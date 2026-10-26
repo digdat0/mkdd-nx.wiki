@@ -1,4 +1,4 @@
-The **MKDD-NX Characters** app turns custom character mods, downloaded for the MKDD Patcher, into characters MKDD-NX loads from the SD card. They show on extra pages of the character select screen. Your disc image and saves are never changed.
+**Characters**, in the MKDD-NX Tools app, turns custom character mods, downloaded for the MKDD Patcher, into characters MKDD-NX loads from the SD card. They show on extra pages of the character select screen. Your disc image and saves are never changed.
 
 ## Download
 
@@ -6,11 +6,11 @@ From the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest):
 
 | Computer | File |
 |---|---|
-| Windows | `MKDD-NX-Characters.exe` |
-| Mac, Apple Silicon (M1 and later) | `MKDD-NX-Characters-arm64.dmg` |
-| Mac, Intel | `MKDD-NX-Characters-x86_64.dmg` |
+| Windows | `MKDD-NX-Tools.exe` |
+| Mac, Apple Silicon (M1 and later) | `MKDD-NX-Tools-arm64.dmg` |
+| Mac, Intel | `MKDD-NX-Tools-x86_64.dmg` |
 
-Nothing else needs installing.
+Nothing else needs installing. It's one app for all of MKDD-NX's tools, each in its own tab: click the **Characters** tab (or **Open** on its card on the **Start** tab). You can switch tabs at any time; each tool keeps what you were doing.
 
 - **Windows:** if it says "Windows protected your PC", click **More info**, then **Run anyway**.
 - **Mac:** open the `.dmg` and drag the app to **Applications**. The app isn't signed by Apple, so the first time, right-click it and choose **Open**. On newer macOS, if that isn't offered, try to open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
@@ -28,7 +28,7 @@ Download them and unzip them. Most come as a folder with a `modinfo.ini` and a `
 2. **Disc image** (optional): your own `.iso` or `.gcm`. Each model is then checked against the character it replaces: its skeleton and its textures. The disc is only read.
 3. Click a character to check or change it:
    - **Name**: the name shown in the game.
-   - **On**: the character it plays as. It takes that character's weight, stats, voice and special item.
+   - **On**: the character it plays as. It takes that character's weight, stats and special item, and its voice unless the mod has its own (below).
    - **Cell**: where it shows on the select screen. **Automatic** lets the game place it.
    - **Author** and **Source link** are kept with the character, so its creator stays credited.
 4. **Remove** takes one out of the list. **Check again** rechecks them all, after you pick a disc image for example.
@@ -41,6 +41,7 @@ sdmc:/switch/MKDD-NX/mods/characters/
         character.ini
         driver.bmd
         face.bti, map.bti, name.bti   (optional)
+        voice/Voice/264.wav ...       (optional: its own voice)
 ```
 
 ## In the game
@@ -48,9 +49,21 @@ sdmc:/switch/MKDD-NX/mods/characters/
 - On the character select screen, **X** and **Y** turn the pages. Page 1 is the game's own 20.
 - A cell with no character on that page is dimmed.
 - Random picks from every page.
-- Up to 128 characters.
+- Up to 256 characters.
 - A missing map icon or name tag is made from the face and the name.
 - A race never has the same character twice, so a custom character and the one it plays as can't race together.
+
+## Voices
+
+Some mods come with their own voice. Most (Shy Guy, Kirby) have an `audio_waves` folder next to `files`, with `Voice`, `SelectVoice` and `CommendationVoice` folders of numbered `.wav` files; each replaces the game's sound with that number. Older ones (Sonic) ship whole rebuilt sound files in `files/AudioRes`: the app finds the sounds that differ from your disc's. Either way the app writes them into the character's `voice` folder, and in the game the character uses them:
+
+- **Voice**: in races and battles.
+- **SelectVoice**: when it's picked on the select screen.
+- **CommendationVoice**: at the awards.
+
+Sounds it doesn't have stay those of the character it plays as. Pick the disc image before exporting: the app then makes each sound fit the one it replaces, as the MKDD Patcher and MKDD Plus do. It's mixed to mono, lowered to that sound's sample rate if higher, and cut to its length; the game's sound tables are made for the original lengths. Without the disc image the game still cuts long sounds, but a mod with rebuilt sound files can't be read at all. The app warns about files the game can't play: anything but 16- or 8-bit PCM `.wav`, or a number the game doesn't have.
+
+A pack with several characters has no voice of its own: the game can't tell whose sounds they are.
 
 ## Without the app
 
@@ -61,11 +74,12 @@ sdmc:/switch/MKDD-NX/mods/characters/
     Some Pack/
         files/MRAM.arc/mram/driver/nokonoko/driver.bmd ...
         names.txt      (optional)
+        audio_waves/   (optional: the voice of a pack with one character)
 ```
 
 ## Command line
 
-The app is `tools/charpack.py` in the repository (Python 3 with Pillow):
+The tool is `tools/charpack.py` in the repository (Python 3 with Pillow):
 
 ```
 py -3 tools/charpack.py                                         the window
@@ -76,6 +90,7 @@ py -3 tools/charpack.py --cli --iso GAME.iso --out OUT MOD [MOD ...]   check and
 
 | What you see | What to do |
 |---|---|
+| The character drives the game's kart | Mods that come with their own kart say so ("kart: ... not used yet"). Custom karts aren't supported yet: the character is used, on the game's kart. |
 | A mod is rejected | The reason is shown. Usually it has no driver model, or it isn't a character mod (a kart or a course). |
 | **Status** says error | Click it for the details. Exporting it anyway may crash or show it wrongly. |
 | The character moves oddly | Its model was made on another character's skeleton. It moves with that character's animations: set **On** to that character. |
