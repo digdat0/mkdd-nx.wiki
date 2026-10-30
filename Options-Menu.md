@@ -11,11 +11,21 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 | Graphics | the page below |
 | Camera | the page below |
 | Controls | **Button mapping** (each Switch button's GameCube button or action: Driver FPV, Kart FPV, jump, camera reset; A, B, R, X and Start always keep a button, the rest may have none) and **Sync controllers** (the system screen for pairing, the player order and single Joy-Cons) |
-| Mods | **Level pack**: which installed mod to play, PLUS or RTGP, or OFF for the standard game (NONE FOUND when no mod is installed; see [Mods](https://github.com/digdat0/mkdd-nx#mods)). **HD textures** (Off (default) / On when `mods/hd/hd-textures.bin` is in the app folder (see [Mods](https://github.com/digdat0/mkdd-nx#mods)), else NO PACK), **Single player battle mode** (On (default) / Off: computer karts fill battles up to 4 karts; with one player, Battle is on the mode page) and **Restart now**, which starts the game again to apply a Level pack change (unsaved race progress is lost) |
+| Multiplayer | the page below |
+| Mods | **Level pack**: which installed mod to play, PLUS, RTGP, RTGPBABY or RTGPCLASSIC, or OFF for the standard game (NONE FOUND when no mod is installed; see [Mods](https://github.com/digdat0/mkdd-nx#mods)). **HD textures** (Off (default) / On when `mods/hd/hd-textures.bin` is in the app folder (see [Mods](https://github.com/digdat0/mkdd-nx#mods)), else NO PACK), **Single player battle mode** (On (default) / Off: computer karts fill battles up to 4 karts; with one player, Battle is on the mode page) and **Restart now**, which starts the game again to apply a Level pack change (unsaved race progress is lost) |
 | Cheats | the page below |
 | Exit game | back to the homebrew menu. **Update** and **Debug** sit on the same row: press right |
 | Update | shows this version and the latest release; **Check for updates** downloads and installs the newest `MKDD-NX.nro`, then **Restart now** starts it (save your progress first). The button reads UPDATE: NEW when there is one |
 | Debug | the page below |
+
+## Multiplayer
+
+| Option | |
+|---|---|
+| Split screen | two players: **Top and bottom** (default, the game's) or **Side by side**, the screens left and right with a HUD laid out for them. Can be changed during a race |
+| LAN play | **ON** / **OFF** (default): LAN play over Wi-Fi with other Switches, from the next start. **A** opens its page: **LAN play**, **LAN peer** (ANY, or the other console's address for networks that block broadcasts; this console's address is in the hint), **Connection** (consoles found, round trip, lost packets) and **Restart now** while a change waits for it. See [[LAN Play|LAN-Play]] |
+
+In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode screen the cheats, laps and any kart stay off until the app restarts.
 
 ## Graphics
 
@@ -32,7 +42,7 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 
 | Option | |
 |---|---|
-| Camera view | Normal (the game's chase camera), Driver FPV (first person from the driver's eyes) or Kart FPV (first person with the kart's front in view), in 1 to 4 player races. Both follow the driver's head, so every kart and character gets its own eye. With either chosen, A opens its page: eye height and eye forward (steps of 5, from the head), tilt (degrees down) and defaults, also in settings.ini (`driver_eye_up`, `driver_eye_forward`, `driver_tilt`, `kart_eye_up`, `kart_eye_forward`, `kart_tilt`). Player 1's setting; each player's right stick click switches their own camera between Normal and Kart FPV (Driver FPV can get a button too, in Button mapping). Y looks behind you in any view |
+| Camera view | Normal (the game's chase camera), Driver FPV (first person from the driver's eyes) or Kart FPV (first person with the kart's front in view), in 1 to 4 player races. Both follow the driver's head, so every kart and character gets its own eye. With either chosen, A opens its page: eye height and eye forward (steps of 5, from the head), tilt (degrees down) and defaults, also in settings.ini (`driver_eye_up`, `driver_eye_forward`, `driver_tilt`, `kart_eye_up`, `kart_eye_forward`, `kart_tilt`). Player 1's setting: changing it changes every player's view; then each player's right stick click switches their own camera between Normal and Kart FPV (Driver FPV can get a button too, in Button mapping). Y looks behind you in any view |
 | Camera height | Low / Medium / Regular (default, the game's) / High: the chase camera's height; it never goes below the kart |
 | Camera distance | Very close / Close / Regular (default, the game's) / Far / Very far: how far the chase camera sits behind the kart |
 | Field of view | Normal / Wide / Wider / Widest / Wideee race camera, kept separately for 4:3 (default Normal) and 16:9 (default Wider); the row changes the current display mode's |

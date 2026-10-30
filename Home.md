@@ -3,21 +3,24 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario K
 ## Playing
 
 - [[Options Menu|Options-Menu]]: every option of the − menu.
+- [[LAN Play|LAN-Play]]: the game's LAN mode over Wi-Fi between Switches (standard game only).
 
 ## Apps
 
 **MKDD-NX Tools**, one app for Windows and Mac, from the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest): `MKDD-NX-Tools.exe`, or `MKDD-NX-Tools-arm64.dmg` (Apple Silicon) / `MKDD-NX-Tools-x86_64.dmg` (Intel). It contains no game code or data. Each tool has its own tab:
 
 - [[HD Textures|HD-Textures-App]]: convert the MKDD HD texture pack for the Switch.
-- [[Characters|Characters-App]]: add custom characters from GameBanana and the MKDD wiki.
+- [[Export MKDD Characters|Characters-App]]: add custom characters from GameBanana and the MKDD wiki.
+- [[Convert WiiMK Characters|Wii-Characters]] (beta): turn a Mario Kart Wii driver into a character.
 - [[Battle Routes|Route-Editor]]: edit the routes the CPUs drive in single player battles.
 
 ## Mods
 
 - [[MKDD Plus|MKDD-Plus]]: the Mario Kart: Double Dash!! Plus mod (3.3 NTSC), its cups, courses and arenas.
-- [[Retro Track Grand Prix|Retro-Track-Grand-Prix]]: Retro Track Grand Prix 2.1, installed on the Switch from its patch.
+- [[Retro Track Grand Prix|Retro-Track-Grand-Prix]]: Retro Track Grand Prix 2.1, and its [[Baby Mode and Classic|Retro-Track-Grand-Prix#baby-mode-and-classic]] 1.4 versions, installed on the Switch from their patches.
 - [[HD Textures|HD-Textures-App]]: the MKDD HD texture pack.
 - [[Character packs|Characters-App]]: custom characters on extra select screen pages.
+- [[Wii characters|Wii-Characters]]: Mario Kart Wii drivers, converted.
 
 ## Building
 

@@ -10,7 +10,7 @@ From the [latest release](https://github.com/digdat0/mkdd-nx/releases/latest):
 | Mac, Apple Silicon (M1 and later) | `MKDD-NX-Tools-arm64.dmg` |
 | Mac, Intel | `MKDD-NX-Tools-x86_64.dmg` |
 
-Nothing else needs installing. It's one app for all of MKDD-NX's tools, each in its own tab: click the **Characters** tab (or **Open** on its card on the **Start** tab). You can switch tabs at any time; each tool keeps what you were doing.
+Nothing else needs installing. It's one app for all of MKDD-NX's tools, each in its own tab: click the **Export MKDD Characters** tab (or **Open** on its card on the **Start** tab). You can switch tabs at any time; each tool keeps what you were doing.
 
 - **Windows:** if it says "Windows protected your PC", click **More info**, then **Run anyway**.
 - **Mac:** open the `.dmg` and drag the app to **Applications**. The app isn't signed by Apple, so the first time, right-click it and choose **Open**. On newer macOS, if that isn't offered, try to open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
@@ -40,18 +40,23 @@ sdmc:/switch/MKDD-NX/mods/characters/
     shyguy/
         character.ini
         driver.bmd
-        face.bti, map.bti, name.bti   (optional)
+        face.bti, map.bti, name.bti   (optional; a face is rendered from the model when the mod has none)
+        selectanm/                    (optional: its own select screen poses)
+        names/                        (optional: its name tag in the other languages)
+        item/, kart/                  (a one-character mod's special item and karts: kept, not used yet)
         voice/Voice/264.wav ...       (optional: its own voice)
 ```
 
 ## In the game
 
-- On the character select screen, **X** and **Y** turn the pages. Page 1 is the game's own 20.
-- A cell with no character on that page is dimmed.
-- Random picks from every page.
+- On the character select screen, **X** and **Y** turn the pages; the page number and the buttons show in the title banner. Page 1 is the game's own 20.
+- With custom characters the screen has a third row: 30 characters a page. Move down from the second row into it.
+- A cell with no character on that page is empty, and the cursors skip it.
+- A custom character and the character it plays as can race together, as can two custom characters of the same one. Each keeps its own model, face on the HUD, map icon and voice.
+- Random (L + R) can land on any character from any page.
 - Up to 256 characters.
-- A missing map icon or name tag is made from the face and the name.
-- A race never has the same character twice, so a custom character and the one it plays as can't race together.
+- A missing face is rendered from the model; a missing map icon or name tag is made from the face and the name.
+- A mod's own select screen poses (`selectanm/`) are used when they're for its model.
 
 ## Voices
 

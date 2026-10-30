@@ -32,5 +32,28 @@ In a cup, **X** and **Y** switch between the mod's course sets.
 
 | What you see | What to do |
 |---|---|
-| The patch is reported on screen and left alone | Only version 2.1 works. A patch for another version or another game isn't installed. |
+| The patch is reported on screen and left alone | Only 2.1, Baby Mode 1.4 and Classic 1.4 work. A patch for another version or another game isn't installed. |
 | Not enough space | The install needs about 2 GB free besides the patch itself. |
+
+## Baby Mode and Classic
+
+The same mod comes in two alternate versions, both 1.4, on the **Files** list of the same [GameBanana download page](https://gamebanana.com/mods/download/594415):
+
+| Version | What it is | Download | Patch inside | Level pack | Saves |
+|---|---|---|---|---|---|
+| **RTGP Baby Mode 1.4** | easier, for newcomers | `rtgp_baby_mode_1_4.zip` | `Baby Mode 1_4.xdelta` | RTGPBABY | `save/rtgpbaby/` |
+| **RTGP Classic 1.4** | with the classic soundtrack | `mario_kart_double_dash_rtgp_classic_ost.zip` | `Mario Kart Double Dash RTGP Classic OST 1_4.xdelta` | RTGPCLASSIC | `save/rtgpclassic/` |
+
+They install exactly as 2.1 does above:
+
+1. Each zip holds only a readme with a Google Drive link to its patch: download the `.xdelta` from that link.
+2. Copy the `.xdelta` into `sdmc:/switch/MKDD-NX/mods/` as it is.
+3. Start the game and choose **INSTALL NOW** when it asks **INSTALL RTGP BABY MODE 1.4?** or **INSTALL RTGP CLASSIC 1.4?**. Each is written to its own folder (`mods/rtgpbaby/`, `mods/rtgpclassic/`), about 2 GB each, then the game offers to delete the patch.
+
+You can install 2.1, Baby Mode and Classic side by side and pick one with **Level pack** on the − menu's **Mods** page, then **Restart now**. Each keeps its own saves.
+
+In a cup, **X** and **Y** switch between the course sets, as in 2.1.
+
+## LAN play
+
+LAN play doesn't work with any version of RTGP: its LAN entry runs code the mod loads from the disc, which MKDD-NX doesn't have. Set **Level pack** to OFF for [[LAN play|LAN-Play]].
