@@ -10,7 +10,7 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 | Game | the page below |
 | Graphics | the page below |
 | Camera | the page below |
-| Controls | **Button mapping** (each Switch button's GameCube button or action: Driver FPV, Kart FPV, jump, camera reset; A, B, R, X and Start always keep a button, the rest may have none) and **Sync controllers** (the system screen for pairing, the player order and single Joy-Cons) |
+| Controls | **Button mapping** (each Switch button's GameCube button or action: Driver FPV, Kart FPV, jump, camera reset; A, B, R, X and Start always keep a button, the rest may have none), **Joy-Con sideways** (the same for a single Joy-Con held sideways) and **Sync controllers** (the system screen for pairing, the player order and single Joy-Cons). See [[Controls]] |
 | Multiplayer | the page below |
 | Mods | **Level pack**: which installed mod to play, PLUS, RTGP, RTGPBABY or RTGPCLASSIC, or OFF for the standard game (NONE FOUND when no mod is installed; see [Mods](https://github.com/digdat0/mkdd-nx#mods)). **HD textures** (Off (default) / On when `mods/hd/hd-textures.bin` is in the app folder (see [Mods](https://github.com/digdat0/mkdd-nx#mods)), else NO PACK), **Single player battle mode** (On (default) / Off: computer karts fill battles up to 4 karts; with one player, Battle is on the mode page) and **Restart now**, which starts the game again to apply a Level pack change (unsaved race progress is lost) |
 | Cheats | the page below |
@@ -79,3 +79,4 @@ In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode scree
 | Show FPS | Off / FPS / FPS + times: ms per game frame of the game thread (GAME), the graphics thread (GX) and the render thread (RENDER); 16.7 is the 60 fps budget |
 | Logging | debug logs on the SD card, for bug reports: GAME, GAME + AUDIO (sound problems), AUDIO, or GAME + BATTLE AI (also every decision of the battle CPUs) |
 | Profiler | Off / On: a sampling profile (`logs/mkdd_prof.bin`) for performance reports, from the next start |
+| Clocks | **System** (default): the game leaves CPU, GPU and memory clocks to the system or an overclock tool (Horizon-OC, sys-clk). **Game**: the game boosts the CPU while booting and raises handheld to CPU 1020, GPU 460, memory 1331 MHz (restored at exit). From the next start. With an overclock tool, keep System: the two would fight over the clocks (uneven frames, a crash when toggling the overclock while booting). For speed on stock clocks, set the resolutions to Auto |

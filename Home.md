@@ -3,6 +3,7 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario K
 ## Playing
 
 - [[Options Menu|Options-Menu]]: every option of the − menu.
+- [[Controls]]: controllers, button mapping and single Joy-Cons.
 - [[LAN Play|LAN-Play]]: the game's LAN mode over Wi-Fi between Switches (standard game only).
 
 ## Apps

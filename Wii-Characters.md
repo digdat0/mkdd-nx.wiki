@@ -19,7 +19,7 @@ A Mario Kart Wii driver comes as a set of `.szs` files, one per kart, named `<ka
    - **Author** and **Source link**: the model's creator and where you got it, kept with the character so they stay credited.
    - **Plays as**: the Double Dash character it replaces on the skeleton, and whose weight, stats, special item and voice it takes. It's guessed from the driver code in the file name (`-kk`: Toadette), then from the skeleton. Wii-only drivers go on a character with a matching skeleton (Funky Kong on Donkey Kong, for example). Change it if you like: **Convert again** redoes it.
 4. Read the notes under the pictures: **OK**, **INFO**, **WARN** and **ERROR** lines say what was converted and what wasn't.
-5. **Output folder**: pick `switch/MKDD-NX/mods/characters/` on the SD card, or a folder to copy there later. Then **Write character folder…**.
+5. **Output folder**: pick `switch/MKDD-NX/mods/characters/` on the SD card, or a folder to copy there later. Then **Write character folder…**. **Write GameCube mod…** writes an [MKDD Patcher](https://github.com/RenolY2/mkdd-track-patcher) mod instead (as a zip or a folder), for a real GameCube or Dolphin: see [[GameCube (MKDD Patcher)|Characters-App#gamecube-mkdd-patcher]].
 
 ```
 sdmc:/switch/MKDD-NX/mods/characters/
@@ -37,13 +37,15 @@ sdmc:/switch/MKDD-NX/mods/characters/
 - **Skeletons:** the driver's body joints must match a Double Dash character's. A model built on a skeleton no Double Dash character has can't be converted, and the tool says so.
 - **Looks:** materials are made Double Dash style (texture, lighting and the model's shine), not a copy of the Wii's shading, so colours and shine can differ a little.
 - **Faces:** where the Wii model paints its eyes on (no numbered eye textures), they stay open, as in Mario Kart Wii. Models with eye textures blink and change expression with the base character's face animations.
-- **Hair:** a separate hair model (Toadette's braids, for example) becomes Toadette's hair model on a Toadette base, or is joined to the head on any other.
+- **Hair:** a separate hair model (Toadette's braids, for example) becomes Toadette's hair model on a Toadette base, or is joined to the head on any other. A driver on Toadette without braids gets none, as in Mario Kart Wii.
 - **Beta:** tested on a range of drivers, but not every model out there. If one looks wrong, open an [issue](https://github.com/digdat0/mkdd-nx/issues) with the file's name and where it's from.
 
 ## Command line
 
 ```
-py -3 tools/wiichar.py IN.szs OUT_FOLDER [--base toadette] [--name NAME] [--author A] [--iso GAME.iso]
+py -3 tools/wiichar.py IN.szs OUT_FOLDER [--base toadette] [--name NAME] [--author A] [--iso GAME.iso] [--gc [--folder]]
 ```
+
+`--gc` writes an MKDD Patcher mod (a zip; with `--folder`, a folder).
 
 Without `--base`, the character is picked from the file name and the skeleton.

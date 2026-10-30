@@ -47,6 +47,10 @@ sdmc:/switch/MKDD-NX/mods/characters/
         voice/Voice/264.wav ...       (optional: its own voice)
 ```
 
+## GameCube (MKDD Patcher)
+
+**Format: GameCube (MKDD Patcher mods)** writes the characters for a real GameCube instead: one [MKDD Patcher](https://github.com/RenolY2/mkdd-track-patcher) mod per character, **as** a zip or a folder, to patch into your own disc image and play on a GameCube or in Dolphin. Each replaces the character it plays as (its model, faces, name and, with a disc image picked, its voice). Two characters on the same one can't be patched together.
+
 ## In the game
 
 - On the character select screen, **X** and **Y** turn the pages; the page number and the buttons show in the title banner. Page 1 is the game's own 20.
@@ -89,6 +93,7 @@ The tool is `tools/charpack.py` in the repository (Python 3 with Pillow):
 ```
 py -3 tools/charpack.py                                         the window
 py -3 tools/charpack.py --cli --iso GAME.iso --out OUT MOD [MOD ...]   check and export
+py -3 tools/charpack.py --cli --gc [--folder] --iso GAME.iso --out OUT MOD [MOD ...]   MKDD Patcher mods
 ```
 
 ## Problems
