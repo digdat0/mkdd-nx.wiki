@@ -7,7 +7,7 @@ it makes from the disc goes to a work folder outside the repository (default `..
 
 | What | Notes |
 |---|---|
-| [devkitPro](https://devkitpro.org/wiki/Getting_Started) | packages `switch-dev switch-sdl2 switch-mesa switch-tools` |
+| [devkitPro](https://devkitpro.org/wiki/Getting_Started) | packages `switch-dev deko3d switch-sdl2 switch-tools` |
 | Python 3.8+ | on Windows run scripts with `py -3` (Git Bash's `python` may be devkitPro's msys2 Python); for an `.rvz` disc image also `py -3 -m pip install zstandard` |
 | Git | on Windows, Git for Windows (its `bash` runs the Switch build) |
 | Java 21 (JDK) | for Ghidra, e.g. Temurin 21 |

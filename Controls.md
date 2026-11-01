@@ -1,4 +1,4 @@
-Up to 4 players. Controllers become players in order: the console in handheld mode first, then wireless controllers as the system numbers them (handheld + one Pro Controller is a 2-player game).
+Up to 4 players. Controllers become players in order: wireless controllers as the system numbers them, then the console in handheld mode (a Pro Controller is player 1 as soon as it wakes, and the attached Joy-Cons are player 2).
 
 ## Pairing
 
@@ -54,7 +54,7 @@ Held sideways with the rail (SL / SR) on top, stick on the left. The stick steer
 
 ## GameCube controller
 
-With the official adapter: its own layout, analog L / R included. Not remappable.
+With the official adapter: its own layout, analog L / R included. Not remappable. It has no - button: player 1 opens the menu by holding Z and pressing Start.
 
 ## Rumble
 

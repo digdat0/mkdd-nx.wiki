@@ -38,6 +38,7 @@ sdmc:/switch/MKDD-NX/mods/characters/
 - **Looks:** materials are made Double Dash style (texture, lighting and the model's shine), not a copy of the Wii's shading, so colours and shine can differ a little.
 - **Faces:** where the Wii model paints its eyes on (no numbered eye textures), they stay open, as in Mario Kart Wii. Models with eye textures blink and change expression with the base character's face animations.
 - **Hair:** a separate hair model (Toadette's braids, for example) becomes Toadette's hair model on a Toadette base, or is joined to the head on any other. A driver on Toadette without braids gets none, as in Mario Kart Wii.
+- **Size:** a driver model over 1 MB has its largest textures made smaller to fit, when textures are what makes it large, and the app says so. One still large, mostly from its geometry, stays as it is with a warning: with many custom characters browsed it may not fit, and then shows the stock character's model.
 - **Beta:** tested on a range of drivers, but not every model out there. If one looks wrong, open an [issue](https://github.com/digdat0/mkdd-nx/issues) with the file's name and where it's from.
 
 ## Command line
