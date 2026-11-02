@@ -13,6 +13,7 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario K
 - [[HD Textures|HD-Textures-App]]: convert the MKDD HD texture pack for the Switch.
 - [[Export MKDD Characters|Characters-App]]: add custom characters from GameBanana and the MKDD wiki.
 - [[Convert WiiMK Characters|Wii-Characters]] (beta): turn a Mario Kart Wii driver into a character.
+- [[Convert WiiMK Karts|Wii-Karts]] (beta): turn a Mario Kart Wii kart into an extra kart.
 - [[Battle Routes|Route-Editor]]: edit the routes the CPUs drive in single player battles.
 
 ## Mods
@@ -22,6 +23,9 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario K
 - [[HD Textures|HD-Textures-App]]: the MKDD HD texture pack.
 - [[Character packs|Characters-App]]: custom characters on extra select screen pages.
 - [[Wii characters|Wii-Characters]]: Mario Kart Wii drivers, converted.
+- [[Extra karts|Extra-Karts]]: GameCube kart mods, copied as they are.
+- [[Wii karts|Wii-Karts]]: Mario Kart Wii karts, converted.
+- [[Stereo music|Stereo-Music]]: the MKDD Plus Expansion Pack.
 
 ## Building
 
