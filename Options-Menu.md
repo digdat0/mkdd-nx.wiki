@@ -1,4 +1,4 @@
-Press **−** at any time in the game for the options menu. Every option below is saved to `config/settings.ini` in the app folder.
+Press **−** at any time in the game for the options menu (or hold it, with **Controls > Open menu** set to a hold). Every option below is saved to `config/settings.ini` in the app folder.
 
 ## Main page
 
@@ -10,7 +10,7 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 | Game | the page below |
 | Graphics | the page below |
 | Camera | the page below |
-| Controls | **Button mapping** (each Switch button's GameCube button or action: Driver FPV, Kart FPV, jump, camera reset; A, B, R, X and Start always keep a button, the rest may have none), **Joy-Con sideways** (the same for a single Joy-Con held sideways) and **Sync controllers** (the system screen for pairing, the player order and single Joy-Cons). See [[Controls]] |
+| Controls | **Button mapping** (each Switch button's GameCube button or action: Driver FPV, Kart FPV, jump, camera reset; A, B, R, X and Start always keep a button, the rest may have none), **Joy-Con sideways** (the same for a single Joy-Con held sideways) **Sync controllers** (the system screen for pairing, the player order and single Joy-Cons) and **Open menu** (Press (default), Hold 3 sec or Hold 5 sec: − opens the menu only once held that long, so a stray press doesn't pause a race; the menu that opens by itself when a controller disconnects then only closes, with − or B). See [[Controls]] |
 | Multiplayer | the page below |
 | Mods | **Level pack**: which installed mod to play, PLUS, RTGP, RTGPBABY or RTGPCLASSIC, or OFF for the standard game (NONE FOUND when no mod is installed; see [Mods](https://github.com/digdat0/mkdd-nx#mods)). **Stereo Music** (Plus only, see [[Stereo music|Stereo-Music]]). **HD textures** (Off (default) / On when `mods/hd/hd-textures.bin` is in the app folder (see [Mods](https://github.com/digdat0/mkdd-nx#mods)), else NO PACK), **Extra Karts** (see [[Extra karts|Extra-Karts]]), **Single player battle mode** (under **Game**: On (default) / Off: computer karts fill battles up to 4 karts; with one player, Battle is on the mode page), **Battle karts** (4 to 8, the karts in a single player battle; the computer karts can be any character, unlocked or not), **Bob-omb hits to win** (4, the game's own, to 20, in a single player Bob-omb Blast: the score still shows 4 stars, each lighting after its share of the hits, and being hit takes one hit off) and **Restart now**, which starts the game again to apply a Level pack change (unsaved race progress is lost) |
 | Cheats | the page below |
@@ -52,9 +52,9 @@ In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode scree
 
 | Option | |
 |---|---|
-| Race HUD | Classic (the game's) or Modern: smaller pieces in the screen corners, 1 to 4 players |
-| Speed | the speedometer in MPH or KM/H |
-| HUD assets | turn each part of the race HUD on or off (position, items, laps, map, speedometer, race order; left/right turns them all on or off), 1 to 4 players |
+| Race HUD | Classic (the game's), Modern (smaller pieces in the screen corners, 1 to 4 players) or Dashboard (one player: a bar along the top with position, items, laps, race time and a speed dial, the map and race order at the edges, and a rear-view mirror in the top left; with 2 to 4 players it is Modern). The mirror shows with the race HUD only, from the countdown, in every camera view |
+| Speed | the speedometer in MPH or KMH |
+| HUD assets | turn each part of the race HUD on or off (position, items, laps, map, speedometer, race order, race timer and Dashboard's rear-view mirror; left/right turns them all on or off), 1 to 4 players |
 | Jump height | Off / Low / Mid (default) / High: a hop on the Jump button (ZL by default) that keeps your speed and follows the slope |
 | Rumble strength | Off / Low (default) / High; the game's own Rumble option must be on too |
 

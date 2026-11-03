@@ -27,7 +27,7 @@ Handheld, Pro Controller and a Joy-Con pair. Driving, by default:
 | Left stick click | camera reset (free camera) |
 | Right stick sideways | free camera |
 | + | pause |
-| − | the options menu |
+| − | the options menu (pressed, or held 3 or 5 seconds with **Controls > Open menu**) |
 
 **Controls > Button mapping** changes what each button does while driving. Menus and the pause screen always keep the standard layout (L and R both Z there). A, B, R, X and Start always keep a button. **Reset to defaults** gives the table above again.
 
