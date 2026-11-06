@@ -38,7 +38,8 @@ Use the **D-pad**, or **flick the left stick**: from the middle to the edge quic
 | Down + Left (or Down, Left) | corkscrew, back and left |
 | Left, Right | whip, to the left |
 | Right, Left | whip, to the right |
-| Up, Down or Down, Up | tabletop |
+| Up, Down | tabletop, laid on its right side |
+| Down, Up | tabletop, laid on its left side |
 | JUMP | rider superman, then cliffhanger |
 
 `+` is both at once (a diagonal), `,` one after the other.
