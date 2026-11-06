@@ -22,7 +22,9 @@ Handheld, Pro Controller and a Joy-Con pair. Driving, by default:
 | X | use item |
 | R | switch driver and rider |
 | Y, L | rear view |
-| ZL | jump (when Game > Jump height is on) |
+| ZL | L: drift, and the rider's slide left in co-op |
+| D-pad, a left stick flick | tricks in the air (when Game > Tricks is on, see [[Tricks]]) |
+| (none) | jump: give it a button in Button mapping (Game > Jump height hops; in the air it does rider tricks) |
 | Right stick click | Kart FPV on / off |
 | Left stick click | camera reset (free camera) |
 | Right stick sideways | free camera |

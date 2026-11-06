@@ -20,6 +20,8 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 
 ## Multiplayer
 
+**Players 2 to 4** pressing − get their own small menu: **Camera** (their view, height, distance and free camera; the field of view stays player 1's), **Button mapping** and **Joy-Con sideways** for their own controller. Until a player changes something there, they use player 1's settings. Everything else in the menu is player 1's.
+
 | Option | |
 |---|---|
 | Split screen | two players: **Top and bottom** (default, the game's) or **Side by side**, the screens left and right with a HUD laid out for them. Can be changed during a race |
@@ -55,7 +57,9 @@ In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode scree
 | Race HUD | Classic (the game's), Modern (smaller pieces in the screen corners, 1 to 4 players) or Dashboard (one player: a bar along the top with position, items, laps, race time and a speed dial, the map and race order at the edges, and a rear-view mirror in the top left; with 2 to 4 players it is Modern). The mirror shows with the race HUD only, from the countdown, in every camera view |
 | Speed | the speedometer in MPH or KMH |
 | HUD assets | turn each part of the race HUD on or off (position, items, laps, map, speedometer, race order, race timer and Dashboard's rear-view mirror; left/right turns them all on or off), 1 to 4 players |
-| Jump height | Off / Low / Mid (default) / High: a hop on the Jump button (ZL by default) that keeps your speed and follows the slope |
+| Jump height | Off / Low / Mid (default) / High: a hop on the Jump button that keeps your speed and follows the slope. Jump has no button by default: give it one in Controls > Button mapping |
+| Tricks | Off (default) / On / On + Wipeouts: flips and spins off ramps and drops with the D-pad or a stick flick, rider tricks on Jump, a boost for a clean landing; On + Wipeouts spins you out when you land mid-trick. Off in LAN play. See [[Tricks]] |
+| Drafting | Off (default) / On: line up right behind another kart at speed; wind streaks show the slipstream filling, and after about 1.25 seconds you get a short mushroom-style boost. Grand Prix and Versus only, off in LAN play. A opens its page: **CPU Drafting** (Off, Weaker or Same As You, the default), **Draft Strength** (Weak, Medium (default) or Strong: how long the boost lasts) and **Draft Distance** (Close, Regular (default) or Far: how far behind a kart a draft starts) |
 | Rumble strength | Off / Low (default) / High; the game's own Rumble option must be on too |
 
 ## Cheats

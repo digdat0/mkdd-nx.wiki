@@ -1,9 +1,11 @@
-Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch port of Mario Kart: Double Dash!!; see the [README](https://github.com/digdat0/mkdd-nx#readme) to get started.
+Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch and Windows port of Mario Kart: Double Dash!!; see the [README](https://github.com/digdat0/mkdd-nx#readme) to get started.
 
 ## Playing
 
 - [[Options Menu|Options-Menu]]: every option of the − menu.
 - [[Controls]]: controllers, button mapping and single Joy-Cons.
+- [[Tricks]]: kart and rider tricks in the air, doubles, combos and the landing boost.
+- [[Windows]]: the Windows build, its launcher, keyboard and controllers.
 - [[LAN Play|LAN-Play]]: the game's LAN mode over Wi-Fi between Switches (standard game only).
 
 ## Apps
