@@ -28,6 +28,20 @@ Use the **D-pad**, or **flick the left stick**: from the middle to the edge quic
 | Down | backflip |
 | Left | 360 (a flat spin) |
 | Right | barrel roll |
+| Up, Up | double front flip |
+| Down, Down | double backflip |
+| Left, Left | double 360 |
+| Right, Right | double barrel roll |
+| Up + Right (or Up, Right) | corkscrew, front and right |
+| Up + Left (or Up, Left) | corkscrew, front and left |
+| Down + Right (or Down, Right) | corkscrew, back and right |
+| Down + Left (or Down, Left) | corkscrew, back and left |
+| Left, Right | whip, to the left |
+| Right, Left | whip, to the right |
+| Up, Down or Down, Up | tabletop |
+| JUMP | rider superman, then cliffhanger |
+
+`+` is both at once (a diagonal), `,` one after the other.
 
 ### Turning a trick into another
 
