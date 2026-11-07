@@ -22,7 +22,7 @@ MKDD-NX\
     config\    settings.ini (shared with the Switch), windows.ini (window, audio, keys)
     logs\      mkdd.log, crash.log, boot.txt
     save\      card_a\*.gci saves, a folder per level pack
-    mods\      hd\, characters\, karts\, audio\, level packs
+    mods\      hd\, characters\, karts\, audio\, lang\, level packs
 ```
 
 **Moving from the Switch:** the folders are the same as the Switch's `sdmc:/switch/MKDD-NX/`. Copy `save\`, `config\settings.ini` and `mods\` over to keep your saves, settings and mods (the PC builds its own shader caches).
@@ -40,7 +40,7 @@ The launcher opens before the game. On its **Game** page, turn off **Show this l
 | Audio | output device, volume, latency, and MKDD Plus's stereo music |
 | Controller | a live picture of a controller (sticks, D-pad, buttons, analog triggers): pick a connected controller and which player it is. Below, its player's **driving buttons**: click a box and press the button. Held buttons light up their row, so you can test the map. **Default buttons** resets only the player shown. Rumble strength |
 | Keyboard | two keys for every controller button. Click a box and press the key; **Default keys** resets them |
-| Mods | the **mod to play** (automatic, off, or an installed level pack), **Install a mod...**, extra characters and extra karts on or off (with how many are in `mods\characters` and `mods\karts`), HD textures, and Open the mods folder |
+| Mods | the **mod to play** (automatic, off, or an installed level pack), the **language** (English, or one from `mods\lang`: see [[Languages]]), **Install a mod...**, extra characters and extra karts on or off (with how many are in `mods\characters` and `mods\karts`), HD textures, and Open the mods folder |
 
 **PLAY** saves everything and starts the game. Game settings go to `config\settings.ini`, the same file the Switch uses. Window, sound and keys go to `config\windows.ini`.
 
