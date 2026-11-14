@@ -20,7 +20,7 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 
 ## Multiplayer
 
-**Players 2 to 4** pressing − get their own small menu: **Camera** (their view, height, distance and free camera; the field of view stays player 1's), **Button mapping** and **Joy-Con sideways** for their own controller. Until a player changes something there, they use player 1's settings. Everything else in the menu is player 1's.
+**Players 2 to 4** pressing − get their own small menu: **Camera** (their view, height, distance and free camera; the field of view, Race HUD and HUD assets stay player 1's), **Button mapping** and **Joy-Con sideways** for their own controller. Until a player changes something there, they use player 1's settings. Everything else in the menu is player 1's.
 
 | Option | |
 |---|---|
@@ -49,19 +49,20 @@ In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode scree
 | Camera distance | Very close / Close / Regular (default, the game's) / Far / Very far: how far the chase camera sits behind the kart |
 | Field of view | Normal / Wide / Wider / Widest / Wideee race camera, kept separately for 4:3 (default Normal) and 16:9 (default Wider); the row changes the current display mode's |
 | Free camera | the right stick (a GameCube pad's C-stick) turns the camera around the kart. When you let go: Snap back (default), Ease back (glides back in about a third of a second) or Stay (until **Camera reset**, a button you choose in Button mapping). Off turns it off. Not on a single sideways Joy-Con |
+| Race HUD | Classic (the game's), Modern (smaller pieces in the screen corners, 1 to 4 players) or Dashboard (one player: a bar along the top with position, items, laps, race time and a speed dial, the map and race order at the edges, and a rear-view mirror in the top left; with 2 to 4 players it is Modern). The mirror shows with the race HUD only, from the countdown, in every camera view |
+| HUD assets | turn each part of the race HUD on or off (position, items, laps, map, speedometer, race order, race timer, Dashboard's rear-view mirror and the coin counter; left/right turns them all on or off), 1 to 4 players |
 
 ## Game
 
 | Option | |
 |---|---|
-| Race HUD | Classic (the game's), Modern (smaller pieces in the screen corners, 1 to 4 players) or Dashboard (one player: a bar along the top with position, items, laps, race time and a speed dial, the map and race order at the edges, and a rear-view mirror in the top left; with 2 to 4 players it is Modern). The mirror shows with the race HUD only, from the countdown, in every camera view |
 | Speed | the speedometer in MPH or KMH |
-| HUD assets | turn each part of the race HUD on or off (position, items, laps, map, speedometer, race order, race timer, Dashboard's rear-view mirror and the coin counter; left/right turns them all on or off), 1 to 4 players |
 | Jump height | Off / Low / Mid (default) / High: a hop on the Jump button that keeps your speed and follows the slope. Jump has no button by default: give it one in Controls > Button mapping |
-| Tricks | Off (default) / On / On + Wipeouts: flips and spins off ramps and drops with the D-pad or a stick flick, rider tricks on Jump, a boost for a clean landing; On + Wipeouts spins you out when you land mid-trick. Off in LAN play. See [[Tricks]] |
+| Tricks | Off (default) / On / On + Wipeouts: hold the D-pad (or flick the stick) in the air to flip and spin, double-tap for specials, rider tricks and poses on Jump; landings are graded and a straight one boosts; On + Wipeouts spins you out on a bail and slows a sketchy landing. Off in LAN play. See [[Tricks]] |
 | Drafting | Off (default) / On: line up right behind another kart at speed; wind streaks show the slipstream filling, and after about 1.25 seconds you get a short mushroom-style boost. Grand Prix and Versus only, off in LAN play. A opens its page: **CPU Drafting** (Off, Weaker or Same As You, the default), **Draft Strength** (Weak, Medium (default) or Strong: how long the boost lasts) and **Draft Distance** (Close, Regular (default) or Far: how far behind a kart a draft starts) |
 | Coins | Off (default) / On: [[Coins]] on the race courses; each one held raises your top speed, hits and falls drop them. Grand Prix and Versus only (not Time Trial, battles or LAN play), from the next race |
 | Rumble strength | Off / Low (default) / High; the game's own Rumble option must be on too |
+| Versus CPUs | Off (default) / up to 4, 5, 6, 7 or 8 karts: a 2 to 4 player Versus race filled with computer karts, from the next race; off in LAN play |
 
 ## Cheats
 

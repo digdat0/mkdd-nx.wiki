@@ -17,7 +17,7 @@ The **Coins** tab in the MKDD-NX Tools app (download it as described on [[Battle
 
 At the top of the tab, pick three things with their **Browse…** buttons. The tab remembers them for next time:
 
-1. **Coins folder**: where layouts are saved. On the Switch, pick `switch/MKDD-NX/coins` on the SD card (create the `coins` folder if there is none). On Windows, a `coins` folder next to `MKDD-NX.exe`.
+1. **Coins folder**: where layouts are saved. On the Switch, pick `switch/MKDD-NX/mods/coins` on the SD card (create the `coins` folder in `mods` if there is none). On Windows, `mods/coins` next to `MKDD-NX.exe`. Layouts in the older `coins` folder still work.
 2. **Disc image**: your own `.iso`, `.gcm`, `.ciso` or `.rvz`, to draw the courses. It's only read; nothing from it is saved.
 3. **Mod folder** (optional): a course mod's folder (the one holding `files`), to edit its courses. **None** clears it.
 

@@ -19,7 +19,7 @@ Nothing else needs installing. It's one app for all of MKDD-NX's tools, each in 
 
 It asks for three folders and files, and remembers them for next time:
 
-1. **Routes folder**: where your routes are saved. Put the SD card in your computer and pick `switch/MKDD-NX/routes` (create the `routes` folder if there is none).
+1. **Routes folder**: where your routes are saved. Put the SD card in your computer and pick `switch/MKDD-NX/mods/routes` (create the `routes` folder in `mods` if there is none). Routes in the older `switch/MKDD-NX/routes` folder still work.
 2. **Disc image** (optional; Cancel skips it): your own `.iso`, `.gcm`, `.ciso` or `.rvz`. It draws the game's arena maps. It's only read; nothing from it is saved.
 3. **MKDD Plus folder** (optional): the mod's folder that holds `files`. It draws MKDD Plus's arena maps.
 
@@ -70,11 +70,11 @@ The selected part is yellow. Point colours show how close a point is to a wall: 
 
 ## Try it in the game
 
-Put the SD card back in the Switch and start a battle in that arena. The game uses `routes/<key>.txt` from the SD card instead of the built-in route. To go back to the built-in route, delete that file.
+Put the SD card back in the Switch and start a battle in that arena. The game uses `mods/routes/<key>.txt` from the SD card instead of the built-in route. To go back to the built-in route, delete that file.
 
 To check which route a battle used, look in the game's logs in `switch/MKDD-NX/logs/` for:
 
-- `route: routes/<key>.txt, network ...`: your file.
+- `route: mods/routes/<key>.txt, network ...`: your file.
 - `route: built-in <key>, network ...`: the built-in route.
 - `route: network not used: <reason>`: a network broke a rule (below), and the next one was used.
 

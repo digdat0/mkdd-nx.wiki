@@ -28,6 +28,10 @@ The size in the Wii file name sets the weight class, and each Wii kart has its o
 
 This matches class and size, not how the kart drove on the Wii. A file name without a Wii kart gets a warning and the base nearest in size. Bowser's and Diddy Kong's karts have six wheels: pick them by hand, and the Wii tires are used on all six.
 
+## Many at once
+
+To convert many karts (and drivers) together, use the **Batch WiiMK** tab: see [[Wii Characters|Wii-Characters#many-at-once]].
+
 ## Limitations
 
 - **Karts only, no bikes.**

@@ -30,6 +30,15 @@ sdmc:/switch/MKDD-NX/mods/characters/
         face.bti, map.bti   (the pack's own icons, else a face rendered from the model)
 ```
 
+## Many at once
+
+The **Batch WiiMK** tab converts a whole collection of drivers and karts in one go, laid out like the [[Characters|Characters-App]] tab:
+
+1. Pick your **disc image** (needed for karts, recommended for drivers) and an **Output folder**.
+2. **Add .szs files…** or **Add folder of mods…** (a mod, or a folder of many mods), or drop them on the window. Each distinct driver becomes a **Character** row and each distinct kart a **Kart** row. A mod that ships its driver in every kart gives one character (its karts are the Wii's own and are left out); a kart mod made for every driver gives one kart.
+3. Pick a row to see its notes and the model from the front and the back, plus the other half of its mod (a character's kart, a kart's driver) when the mod has one. Change **Name**, **Author**, **Source link**, and **Plays as** (characters) or **Next to** (karts): a new pick converts that row again. **Remove** drops a row.
+4. **Export…** writes `characters/<name>/` and `karts/<name>/` in the output folder. Copy both into the SD card's `/switch/MKDD-NX/mods/`. With the **GameCube (MKDD Patcher mods)** format, only the characters are written.
+
 ## Limitations
 
 - **Drivers only, no karts.** The kart isn't converted: the character drives the Double Dash kart you pick.

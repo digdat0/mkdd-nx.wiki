@@ -18,7 +18,7 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch and Windows por
 - [[Convert WiiMK Karts|Wii-Karts]] (beta): turn a Mario Kart Wii kart into an extra kart.
 - [[Battle Routes|Route-Editor]]: edit the routes the CPUs drive in single player battles.
 - [[Coins]]: coins on the race courses, and placing your own.
-- [[Languages]]: copy French, German, Italian and Spanish from your own PAL disc.
+- [[Languages]]: copy French, German, Italian and Spanish from your own PAL disc, or Japanese from your own Japanese disc.
 
 ## Mods
 
@@ -30,7 +30,7 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch and Windows por
 - [[Extra karts|Extra-Karts]]: GameCube kart mods, copied as they are.
 - [[Wii karts|Wii-Karts]]: Mario Kart Wii karts, converted.
 - [[Stereo music|Stereo-Music]]: the MKDD Plus Expansion Pack.
-- [[Languages]]: the game in French, German, Italian or Spanish, from your own PAL disc.
+- [[Languages]]: the game in French, German, Italian, Spanish or Japanese, from your own PAL or Japanese disc.
 
 ## Building
 
