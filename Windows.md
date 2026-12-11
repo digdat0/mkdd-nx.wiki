@@ -27,7 +27,7 @@ MKDD-NX\
 
 **Moving from the Switch:** the folders are the same as the Switch's `sdmc:/switch/MKDD-NX/`. Copy `save\`, `config\settings.ini` and `mods\` over to keep your saves, settings and mods (the PC builds its own shader caches).
 
-**Updating:** download the new zip and copy its `MKDD-NX.exe` over the old one. Keep the `config\`, `save\` and `mods\` folders. There is no in-game updater on Windows.
+**Updating:** use the launcher's **Updates** page (or **Update** in the − menu), or download the new zip and copy its `MKDD-NX.exe` over the old one. Keep the `config\`, `save\` and `mods\` folders.
 
 ## The launcher
 
@@ -35,8 +35,8 @@ The launcher opens before the game. On its **Game** page, turn off **Show this l
 
 | Page | Settings |
 |---|---|
-| Game | the **disc image** (found next to the exe, or Browse...), widescreen 16:9, frame rate counter (Off, FPS, FPS and frame times), **LAN play** and the other computer's or Switch's address (only for networks that block broadcasts), show this launcher, the log file (Off, Game, Game and audio, Game and battle AI) and Open the game folder |
-| Graphics | window size, full screen, render resolution (Automatic fits the window, or Native 640 x 480 up to 4x 2560 x 1920), texture filtering (up to anisotropic 16x), field of view for 16:9 and for 4:3, and the 4:3 border art. HUD, camera and colours are in the game's − menu |
+| Game | the **disc image** (found next to the exe, or Browse...), **screen shape** (4:3, 16:9, 21:9 or 32:9), split screen full detail, frame rate counter (Off, FPS, FPS and frame times), **LAN play** and the other computer's or Switch's address (only for networks that block broadcasts), show this launcher, the log file (Off, Game, Game and audio, Game and battle AI) and Open the game folder |
+| Graphics | window size, full screen, render resolution (Automatic fits the window, or Native 640 x 480 up to 8x), **anti-aliasing** (2x or 4x supersampling, with Automatic resolution), **sharpen**, texture filtering (up to anisotropic 16x), field of view for 16:9 and for 4:3, and the 4:3 border art. HUD, camera and colours are in the game's − menu |
 | Audio | output device, volume, latency, and MKDD Plus's stereo music |
 | Controller | a live picture of a controller (sticks, D-pad, buttons, analog triggers): pick a connected controller and which player it is. Below, its player's **driving buttons**: click a box and press the button. Held buttons light up their row, so you can test the map. **Default buttons** resets only the player shown. Rumble strength |
 | Keyboard | two keys for every controller button. Click a box and press the key; **Default keys** resets them |

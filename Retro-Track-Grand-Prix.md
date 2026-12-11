@@ -56,4 +56,4 @@ In a cup, **X** and **Y** switch between the course sets, as in 2.1.
 
 ## LAN play
 
-LAN play doesn't work with any version of RTGP: its LAN entry runs code the mod loads from the disc, which MKDD-NX doesn't have. Set **Level pack** to OFF for [[LAN play|LAN-Play]].
+[[LAN play|LAN-Play]] works with RTGP, Baby Mode and Classic, with the mod's own character and kart selection. Every console needs the same level pack.

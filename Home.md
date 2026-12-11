@@ -5,8 +5,9 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch and Windows por
 - [[Options Menu|Options-Menu]]: every option of the − menu.
 - [[Controls]]: controllers, button mapping and single Joy-Cons.
 - [[Tricks]]: kart and rider tricks in the air, doubles, combos and the landing boost.
+- [[Custom Tracks|Custom-Tracks]]: add community race tracks and make your own cups.
 - [[Windows]]: the Windows build, its launcher, keyboard and controllers.
-- [[LAN Play|LAN-Play]]: the game's LAN mode over Wi-Fi between Switches (standard game only).
+- [[LAN Play|LAN-Play]]: the game's LAN mode over Wi-Fi between Switches (standard game or Retro Track Grand Prix).
 
 ## Apps
 
@@ -25,6 +26,7 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch and Windows por
 - [[MKDD Plus|MKDD-Plus]]: the Mario Kart: Double Dash!! Plus mod (3.3 NTSC), its cups, courses and arenas.
 - [[Retro Track Grand Prix|Retro-Track-Grand-Prix]]: Retro Track Grand Prix 2.1, and its [[Baby Mode and Classic|Retro-Track-Grand-Prix#baby-mode-and-classic]] 1.4 versions, installed on the Switch from their patches.
 - [[HD Textures|HD-Textures-App]]: the MKDD HD texture pack.
+- [[Custom tracks|Custom-Tracks]]: community race tracks, Single Race and Custom Cup.
 - [[Character packs|Characters-App]]: custom characters on extra select screen pages.
 - [[Wii characters|Wii-Characters]]: Mario Kart Wii drivers, converted.
 - [[Extra karts|Extra-Karts]]: GameCube kart mods, copied as they are.

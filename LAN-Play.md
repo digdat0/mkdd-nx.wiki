@@ -4,8 +4,7 @@ Mario Kart: Double Dash!! has a LAN mode: GameCubes with Broadband Adapters, lin
 
 - Two or more Switches running MKDD-NX **1.7.0 or later**, all the **same version**.
 - All on the **same Wi-Fi network** (the same router). 5 GHz Wi-Fi near the router works best.
-- The **standard game** on every console: **Level pack** OFF on the − menu's **Mods** page.
-  - Retro Track Grand Prix and its Baby Mode and Classic versions can't use LAN mode: their LAN entry runs code the mod loads from the disc, which MKDD-NX doesn't have.
+- The **same level pack** on every console (the − menu's **Mods** page): OFF for the standard game, or the same version of [[Retro Track Grand Prix|Retro-Track-Grand-Prix]].
   - MKDD Plus hasn't been tested.
 
 ## Set up
@@ -29,6 +28,10 @@ The game's LAN dialogs are reworded for the Switch ("Wi-Fi mode", "Nintendo Swit
 
 With **FPS counter** on (Debug), the counter also shows the Wi-Fi link during LAN play, in yellow when it's poor.
 
+## Characters and karts
+
+Each player picks their own pair of characters and their kart (the GameCube game hands them out at random). In the standard game this is AdolescentSeagull's LAN Character/Kart Selection, built in: use a clean disc image, not one with that patch already applied. Retro Track Grand Prix has its own version of the selection.
+
 ## During LAN play
 
 - **Every console plays the same game.** From the first Wi-Fi mode screen until the app restarts, MKDD-NX's gameplay changes are off on every console: the cheats (mini-turbos, perfect starts, special items), laps, any kart, the jump button, and computer karts in Wi-Fi battles. Every console simulates every kart from the players' inputs alone, so any difference would make the races drift apart.
@@ -43,9 +46,9 @@ With **FPS counter** on (Debug), the counter also shows the Wi-Fi link during LA
 |---|---|
 | Connection stays at **LOOKING...** | The consoles aren't on the same network, or the network blocks broadcasts (guest networks, some office or school Wi-Fi, "AP isolation" on a router). Set **LAN peer** on one console to the other's address (shown on the LAN peer row's hint), restart, and try again. If it still finds nothing, the network blocks traffic between devices: try another network, or a phone hotspot both Switches join. |
 | **N FOUND** with no time | The other console runs an older MKDD-NX. Update both to the same version. |
-| "Data could not be properly transferred" | The consoles stopped agreeing on the race: different versions or level packs, or the Wi-Fi dropped too much. Check both run the same version with **Level pack** OFF, then move nearer the router or use 5 GHz. |
+| "Data could not be properly transferred" | The consoles stopped agreeing on the race: different versions or level packs, or the Wi-Fi dropped too much. Check both run the same version and the same **Level pack**, then move nearer the router or use 5 GHz. |
 | High round trip or lost packets in the hint | Move nearer the router, use 5 GHz, or reduce other traffic on the network. |
-| Wi-Fi mode missing from the title screen | **LAN play** is OFF, the change waits for **Restart now**, or a Retro Track Grand Prix level pack is on. |
+| Wi-Fi mode missing from the title screen | **LAN play** is OFF, or the change waits for **Restart now**. |
 
 For a bug report, set **Logging** to **GAME** (Debug) on each console before playing, and attach every console's `logs/` folder (see [Reporting bugs](https://github.com/digdat0/mkdd-nx#reporting-bugs)). The `eth:` and `lan:` lines show what the link did.
 

@@ -25,6 +25,7 @@ also opens by itself when a controller in use disconnects; reconnect it and clos
 | Option | |
 |---|---|
 | Split screen | two players: **Top and bottom** (default, the game's) or **Side by side**, the screens left and right with a HUD laid out for them. Can be changed during a race |
+| Full detail | **Off** (default) / **On**: with 2 to 4 players, load the single player version of each course and its single player objects (the game uses simpler ones in split screen). Costs frame rate. From the next course selection; never in LAN play |
 | LAN play | **ON** / **OFF** (default): LAN play over Wi-Fi with other Switches, from the next start. **A** opens its page: **LAN play**, **LAN peer** (ANY, or the other console's address for networks that block broadcasts; this console's address is in the hint), **Connection** (consoles found, round trip, lost packets) and **Restart now** while a change waits for it. See [[LAN Play|LAN-Play]] |
 
 In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode screen the cheats, laps and any kart stay off until the app restarts.
@@ -33,10 +34,12 @@ In LAN play the menu doesn't pause the game, and from the first Wi-Fi mode scree
 
 | Option | |
 |---|---|
-| Widescreen | 16:9 (default): wider game camera, race HUD at the screen edges, menus 4:3 in the middle; or 4:3 |
+| Widescreen | 16:9 (default): wider game camera, race HUD at the screen edges, menus 4:3 in the middle; or 4:3. On Windows and Linux also 21:9 and 32:9 |
 | 4:3 edge border | Off / On: checkered border art in the side bars during races in 4:3 (menus keep black bars) |
-| Docked resolution | on the TV (1080p output): Native (640x480), 1.5X, 2X (1280x960), 3X, 4X or Auto (default: 2X, stepping down when the frame rate drops). 4X holds about 60 fps with one player at stock clocks; 2 to 4 players run slower; handheld uses Handheld resolution |
-| Handheld resolution | on the Switch screen (1280x720): Native (the game's own 640x480), 1.25X, 1.5X (960x720, as many lines as the screen), 2X, 3X (about 30 fps at stock clocks) or Auto (default: 1.5X, stepping down when the frame rate drops) |
+| Docked resolution | on the TV (1080p output): Native (640x480), 1.5X, 2X (1280x960), 3X, 4X or Auto (default: 2X, stepping down when the frame rate drops). 4X holds about 60 fps with one player at stock clocks; 2 to 4 players run slower; handheld uses Handheld resolution. Windows and Linux also have 5X, 6X and 8X |
+| Handheld resolution | on the Switch screen (1280x720): Native (the game's own 640x480), 1.25X, 1.5X (960x720, as many lines as the screen), 2X, 3X (about 50 to 60 fps at stock clocks, depending on the course) or Auto (default: 1.5X, stepping down when the frame rate drops) |
+| Anti-aliasing | Windows and Linux, with the resolution on Auto: Off, 2x or 4x supersampling (smoother edges; needs a fast graphics card) |
+| Sharpen | Windows and Linux: Off, Low, Medium or High |
 | Texture filtering | Normal / 2x / 4x / 8x / 16x anisotropic filtering: sharper roads and walls at a distance (most visible with HD textures, which have mipmaps) |
 | Color | Accurate / Vivid / Custom brightness, contrast, saturation (hold Y on that page to preview); saved to `config/color.ini` |
 
