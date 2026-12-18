@@ -6,7 +6,9 @@ Custom items work in the **standard game** only. They are off in [[LAN play|LAN-
 
 ## Add items
 
-1. Download the item mods you want from their authors (Double Dash item mods, and the Mario Kart Wii mod **Item Fever**).
+1. Download the item mods you want from their authors (see [Where the items come from](#where-the-items-come-from)):
+   - **Item Fever**, a Mario Kart Wii mod by Kiwinner, which most of the items come from: [item-fever-111.zip](https://gamebanana.com/dl/1887874) (direct download from GameBanana).
+   - The Double Dash item mods for Boonana, Bullet Bill, DK Barrel, Life Mushroom, Metal Box, Mini Mushroom and Pac-Man, from the [List of Custom Items](https://mkdd.org/wiki/List_of_Custom_Items) on the MKDD wiki.
 2. Open **MKDD-NX Tools** (see the [[Characters app|Characters-App]] for where to get it) and go to the **Items** page. Drag the downloads onto it. It finds the mods by their files and writes one folder per item.
 3. Copy the result into `mods/items/`:
    - **Switch:** `switch/MKDD-NX/mods/items/` on the SD card.
@@ -36,10 +38,10 @@ Each custom item takes over some of the rolls of one of the game's items, so the
 | **Explosive Shell** | A red shell that explodes where it hits |
 | **Purple Shell** | A red shell that also shrinks whoever it hits |
 | **Snowball** | A shell that freezes the kart it hits for two seconds |
-| **Boonana** | A banana that steals the item of whoever slips on it |
-| **DK Barrel** | A banana that explodes |
-| **Homing Bill** | The blue shell, drawn as a Bullet Bill |
-| **Pac-Man** | The Chain Chomp, drawn as Pac-Man |
+| [**Boonana**](https://mkdd.org/wiki/Boonana) | A banana that steals the item of whoever slips on it |
+| [**DK Barrel**](https://mkdd.org/wiki/DK_Barrel) | A banana that explodes |
+| [**Homing Bill**](https://mkdd.org/wiki/Bullet_Bill) | The blue shell, drawn as a Bullet Bill |
+| [**Pac-Man**](https://mkdd.org/wiki/Pac-Man) | The Chain Chomp, drawn as Pac-Man |
 
 ### Mushrooms and forms
 
@@ -48,11 +50,11 @@ Each custom item takes over some of the rolls of one of the game's items, so the
 | **Rainbow Mushroom** | A golden mushroom whose first boost also makes you a star |
 | **Mega Mushroom** | Boost, then 8 seconds big: items pass through you and karts you touch spin out |
 | **Giga Mushroom** | A bigger Mega Mushroom |
-| **Mini Mushroom** | A small kart: items miss you and nobody runs you over |
+| [**Mini Mushroom**](https://mkdd.org/wiki/Mini_Mushroom) | A small kart: items miss you and nobody runs you over |
 | **Boo Mushroom** | A boost, and the Boo's ghost for a while |
-| **Life Mushroom** | A boost. The next time you spin out within 20 seconds, you get a star instead |
+| [**Life Mushroom**](https://mkdd.org/wiki/Life_Mushroom) | A boost. The next time you spin out within 20 seconds, you get a star instead |
 | **Rock Mushroom** | Six seconds as a boulder with repeating boosts. You keep the wheel |
-| **Metal Box** | Ten seconds as a heavy metal box. You keep the wheel |
+| [**Metal Box**](https://mkdd.org/wiki/Metal_Box) | Ten seconds as a heavy metal box. You keep the wheel |
 | **Bullet Bill** | Five seconds as a Bullet Bill that steers itself along the course, boosting and spinning out whatever it touches |
 | **Banzai Bill** | Seven seconds as a bigger Bullet Bill |
 | **Feather** | A big jump with a boost on landing |
@@ -76,4 +78,22 @@ Each custom item takes over some of the rolls of one of the game's items, so the
 - A used item's object is let go of the hand when its effect ends, so the next roll is a normal one.
 - If a model doesn't load, the log says so (`items:` lines in `logs/mkdd.log`) and that item is left out of the race.
 
-Credits: the items are the work of their mod authors. Item Fever is a Mario Kart Wii mod.
+## Where the items come from
+
+The items are the work of their authors. Nothing of theirs is included here: you download it from them.
+
+**[Item Fever](https://gamebanana.com/dl/1887874)** (`item-fever-111.zip`, direct download) is a Mario Kart Wii mod by [Kiwinner](https://gamebanana.com/members/6070236). These items are from it: Black Shell, Purple Shell, Explosive Shell, Boonana, Boo, Boo Mushroom, Rainbow Mushroom, Rock Mushroom, Giga Mushroom, Snowball, Penguin Suit, Feather, ? Block, Pull Star, Magic Wand, Banzai Bill, Bullet Bill, Mega Mushroom, Thunder Cloud, Blooper and POW Block.
+
+**Double Dash item mods**, from the MKDD wiki's [List of Custom Items](https://mkdd.org/wiki/List_of_Custom_Items):
+
+| Item | Author | Replaces |
+|---|---|---|
+| [Boonana](https://mkdd.org/wiki/Boonana) | [Crow8028](https://mkdd.org/wiki/Crow8028) | Banana |
+| [Bullet Bill](https://mkdd.org/wiki/Bullet_Bill) (the Homing Bill here) | [AdolescentSeagull](https://mkdd.org/wiki/AdolescentSeagull) and [Crow8028](https://mkdd.org/wiki/Crow8028) | Blue Shell |
+| [DK Barrel](https://mkdd.org/wiki/DK_Barrel) | [Crow8028](https://mkdd.org/wiki/Crow8028) | Giant Banana |
+| [Life Mushroom](https://mkdd.org/wiki/Life_Mushroom) | [Princess I](https://mkdd.org/wiki/Princess_I) | Mushroom |
+| [Metal Box](https://mkdd.org/wiki/Metal_Box) | [Crow8028](https://mkdd.org/wiki/Crow8028) | Star |
+| [Mini Mushroom](https://mkdd.org/wiki/Mini_Mushroom) | [Crow8028](https://mkdd.org/wiki/Crow8028) | Lightning |
+| [Pac-Man](https://mkdd.org/wiki/Pac-Man) | [Crow8028](https://mkdd.org/wiki/Crow8028) | Chain Chomp |
+
+Thank you to Kiwinner, Crow8028, AdolescentSeagull and Princess I.
