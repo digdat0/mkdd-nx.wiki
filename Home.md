@@ -8,6 +8,8 @@ Welcome to the MKDD-NX wiki. MKDD-NX is a native Nintendo Switch and Windows por
 - [[Custom Tracks|Custom-Tracks]]: add community race tracks and make your own cups.
 - [[Windows]]: the Windows build, its launcher, keyboard and controllers.
 - [[LAN Play|LAN-Play]]: the game's LAN mode over Wi-Fi between Switches (standard game or Retro Track Grand Prix).
+- [[Online Party|Online-Party]]: our own multiplayer: host or join a lobby on your network, Race, Trick Style or Battle with up to 8 karts.
+- [[Custom Items|Custom-Items]]: 27 new items in the item roulette, chosen under Mods > Items.
 
 ## Apps
 
